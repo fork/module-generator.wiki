@@ -11,5 +11,6 @@
 * Publish module to a npm registry
 * Make project installable as global npm module
 * Add ability to override template files
+* Add the possibility to have just a small JS file without async loading the asset
 
 
