@@ -3,6 +3,7 @@
 * Add ability to render module in styleguide (create corresponding files in src/html/ directory)
 * Add more sophisticated validation of module-name
 * Make output-path/javascript-src-path configurable
+* Put package in ui-pattern-lib
 
 **Point's to discuss**
 
